@@ -1,0 +1,96 @@
+@media screen and (width >=500px) {
+     .competences > ul {
+        padding: revert;
+        gap: revert;
+        width: revert;
+    }
+    .autre {
+        display: flex;
+    }
+    .autre>div {
+        width: 50%;
+    }
+}
+@media screen and (width >= 700px) {
+    .ensemble {
+        margin: 100px;
+    }
+    h1 {
+        font-size: clamp(1rem, 10vw, 5rem);
+    }
+    .prenom>p {
+        font-size: clamp(1.2rem, 3vw, 3rem);
+    }
+    .information {
+        font-size: clamp(1.2rem, 3vw, 3rem);
+    }
+    td {
+        width: 40%;
+    }
+    .contenudroite {
+        padding: 0 50px 0 50px;
+    }
+}
+@media screen and (width >= 1000px) {
+    h1 {
+        font-size: clamp(1rem, 13vw, 6rem);
+    }
+    ul {
+        font-size: 20px;
+    }
+    .secdroite {
+        font-size: 20px;
+    }
+}
+@media screen and (width >= 1200px) {
+    .ensemble {
+        margin: 150px;
+        display: flex;
+    }
+    .secgauche {
+        width: 50%;
+        border-bottom-left-radius: inherit;
+        border-top-right-radius: revert;
+        margin-bottom: revert;
+        box-shadow: 10px 0px 10px;
+    }
+    h1 {
+        font-size: clamp(1rem, 5vw, 6rem);
+    }
+    .prenom>p {
+        font-size: 25px;
+    }
+    .information {
+        font-size: 25px;
+    }
+    .imginfo {
+        width: 50px;
+    }
+    td {
+        width: revert ;
+    }
+    .fleurbottom>img {
+        border-radius: 50px;
+        margin-top: auto;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+    .secdroite {
+        width: 50%;
+    }
+    h2 {
+        font-size: 35px;
+    }
+    ul {
+        padding: revert;
+    }
+    .competences > ul {
+        columns: revert;
+    }
+}
+@media screen and (width >= 1800px) {
+    .ensemble {
+        margin: 250px;
+    }
+}

@@ -1,0 +1,136 @@
+.ensemble {
+    margin: 30px;
+    box-shadow: 40px 0px 50px black;
+    border-radius: 50px;
+}
+.secgauche {
+    background: linear-gradient(to left,#ff6a00, #fff20080);
+    text-align: center;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+    box-shadow: 10px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-bottom: 20px;
+}
+h1 {
+    font-family: "Lavishly Yours", cursive;
+    font-weight: 500;
+    font-size: clamp(1rem, 10vw, 4rem);
+    margin: 0;
+}
+#monage {
+    font-family: "Lavishly Yours", cursive;
+    margin-bottom: 20px;
+    font-size: clamp(1rem, 6vw, 3rem);
+}
+.fleurlotus {
+    width: 70%;
+    align-self: center;
+    padding: 30px;
+}
+.prenom>p {
+    font-size: clamp(1.2rem, 4vw, 5rem);
+    padding: 0 30px 0 30px;
+}
+.information {
+    margin: 50px 0 50px 0;
+    font-size: clamp(1.2rem, 3.5vw, 3rem);
+}
+td {
+    width: 20%;
+}
+.parainfo {
+    text-align: left;
+}
+.imginfo {
+    width: 7vw;
+    margin: 20px;
+    display: initial;
+}
+.fleurbottom {
+    display: flex;
+}
+.fleurbottom>img {
+    width: 70%;
+}
+.secdroite {
+    font-size: 15px;
+}
+.secdroiteimg {
+    width: 100%;
+}
+.contenudroite {
+    padding: 0 30px 0 30px;
+}
+h2 {
+    font-size: 30px;
+    text-align: center;
+    margin: 20px;
+}
+ul {
+    font-size: 15px;
+}
+.competences > ul {
+    columns: 2;
+    padding: 10px;
+    gap: 20px;
+    width: 100%;
+}
+.autre {
+    margin-bottom: 20px;
+}
+.autre>div {
+    padding: 0 10px 0 10px;
+}
+.formulaire {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+.formdroite, .formgauche {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 10px;
+}
+.formdroite > input {
+    width: 70%;
+    border: solid 1px;
+    border-radius: 5px;
+}
+.formgauche > input {
+    width: 70%;
+    border: solid 1px;
+    border-radius: 5px;
+}
+.message {
+    display: flex;
+    flex-direction: column;
+    width: 80%;;
+    margin: auto;
+}
+#symbolemessage::after {
+    content: "↴";
+    margin-left: 5px;
+    font-size: 35px;
+    position: relative;
+    top: 10px;
+}
+.message > input {
+    align-self: center;
+    margin: 15px;
+    font-size: 15px;
+    background: linear-gradient(to left,#ff6a00, #fff20080);
+    border-radius: 10px;
+    padding: 5px;
+    cursor: pointer;
+}
+.message > textarea {
+    height: 130px;
+    border-radius: 10px;
+}
+.message > label {
+    margin-bottom: 10px;
+}

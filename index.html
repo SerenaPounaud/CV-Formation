@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <title>Mon CV</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">-->
+        <link rel="stylesheet" href="media_queries.css">
+        <link href="reset.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap" rel="stylesheet">
+                
+    </head>
+<body class="ensemble">
+    <section class="secgauche">
+        <img src="img/fleurlotus.png" alt="fleur de lotus" class="fleurlotus">
+            <div class="prenom">
+                <header><h1>Séréna Pounaud</h1></header>
+                <p id= "monage"></p>
+                <p>Recherche de stage pour valider ma formation de développeuse web full stack</p>
+            </div>
+            <table class="information">
+                <tr>
+                    <td><img src="img/car-solid-full.png" alt="logo de voiture" class="imginfo"></td>
+                    <td class="parainfo"><p>Permis b + Véhicule</p></td>
+                </tr>
+                <tr>
+                    <td><img src="img/location-dot-solid-full.png" alt="logo de position" class="imginfo"></td>
+                    <td class="parainfo"><p>Saint Ciers sur Gironde</p></td>
+                </tr>
+                <tr>
+                    <td><img src="img/at-solid-full.png" alt="logo d'une adresse email" class="imginfo"></td>
+                    <td class="parainfo"><p>serena0105@live.fr</p></td>
+                </tr>
+                <tr>
+                    <td><img src="img/mobile-regular-full.png" alt="logo d'un téléphone" class="imginfo"></td>
+                    <td class="parainfo"><p>06-86-20-29-59</p></td>
+                </tr>
+            </table>
+                <div class="fleurbottom">
+                    <img src="img/rose2.png" alt="Fleur">
+                </div>
+    </section>
+    <section class="secdroite">
+        <img src="img/lignedoré2.png" alt="Ligne dorée" class="secdroiteimg">
+            <div class="contenudroite">
+                <div>
+                    <header><h2>Cursus</h2></header>
+                    <ul>
+                        <li>2025 - Ilaria Digital School (formation en cours)</li>
+                        <li>2022 - Insup Formation, Blaye</li>
+                        <li>2019-2020 - Garantie Jeunes, Blaye</li>
+                        <li>2017-2018 - CIO, Blaye</li>
+                        <li>2017 - CAP ATMFC (Assistant Technique en Milieu Familial et Collectif), Lycée Jean Hyppolite de Jonzac</li>
+                        <li>2015 - Brevet du collège, Collège de Saint Ciers sur Gironde</li>
+                    </ul>
+                </div>
+                <div>
+                    <header><h2>Expériences</h2></header>
+                    <h3>6 au 27 juin 2024</h3>
+                    <p>Ateliers découvertes métiers du némurique (HTML, CSS, Robotique, Technicien système&réseau), Le Pixel à Cenon</p>
+                    <h3>8 mai au 26 juin 2024</h3>
+                    <p>Parcours découverte Digistart (apprentissage langage de programmation HTML, CSS, JS), Konexio à Bordeaux</p>
+                    <h3>2 au 5 mars (stage) 2024</h3>
+                    <p>Développeur, Beecoming de Montlieu la Garde</p>
+                </div>
+                <div class="competences">
+                    <header><h2>Compétences</h2></header>
+                    <ul>
+                        <li>Connaissance en HTML, CSS, JavaScript, Node.JS + Express, Angular, SQL, Tests logiciels, Sécurité web, accéssibilité, optimisation, Api Rest</li>
+                        <li>Initiation à Linux</li>
+                        <li>Modélisation UML, gestion de projet Agile</li>
+                        <li>Référencement naturel/SEO</li>
+                        <li>Notions bureautique (Microsoft 365 -> word, powerpoint), Figma, Canva, GitHub, Visual Studio Code</li>
+                    </ul>
+                </div>
+            <section class="autre">
+                <div>
+                    <header><h2>Loisirs</h2></header>
+                    <p>Musique, jeux video, sport</p>
+                </div>
+                <div>
+                    <header><h2>Qualités</h2></header>
+                    <p>Minutieuse, discrète, ponctuelle, organisée, sérieuse</p>
+                </div>
+            </section>
+                <form action="" method="post">
+                    <div class="formulaire">
+                        <div class="formgauche">
+                            <label for="nominput">Nom</label>
+                            <input id="nominput" type="text" name="nom" required>
+                            
+                            <label for="prenominput">Prénom</label>
+                            <input id="prenominput" type="text" name="prenom" required>
+                            
+                            <label for="entrepriseinput">Nom d'entreprise</label>
+                            <input id="entrepriseinput" type="text" name="entreprise">
+                        </div>
+
+                        <div class="formdroite">
+                            <label for="emailinput">Email</label>
+                            <input id="emailinput" type="email" name="email" required>
+                            
+                            <label for="paysinput">Pays/Principauté</label>
+                            <input id="paysinput" type="text" name="pays" required>
+                            
+                            <label for="regioninput">Régions/Régions d'Outre-Mer</label>
+                            <input id="regioninput" list="region" name="region">
+                                <datalist id="region" >
+                                    <option value="Nouvelle Aquitaine">
+                                    <option value="Auvergne Rhône Alpes">
+                                    <option value="Bourgogne Franche Comté">
+                                    <option value="Bretagne">
+                                    <option value="Centre Val de Loire">
+                                    <option value="Corse">
+                                    <option value="Grand Est">
+                                    <option value="Guadeloupe">
+                                    <option value="Guyane">
+                                    <option value="Hauts de France">
+                                    <option value="Ile de France">
+                                    <option value="La Ruénion">
+                                    <option value="Martinique">
+                                    <option value="Mayotte">  
+                                    <option value="Normandie">
+                                    <option value="Occitanie">
+                                    <option value="Pays de la Loire">
+                                    <option value="Provence Alpes Côte d'Azur">
+                                </datalist> 
+                            </div>  
+                    </div>
+                    <div class="message">
+                        <label id="symbolemessage" for="message">Message</label>
+                        <textarea name="message" id="message"></textarea>
+                        <input type="submit" value="Envoyer">
+                    </div>
+                </form>
+            </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
